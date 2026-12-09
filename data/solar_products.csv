@@ -1,0 +1,5 @@
+Product_ID,System_Size_kW,Panel_Type,Product_Price
+SP01,3,Mono PERC,180000
+SP02,5,Mono PERC,280000
+SP03,8,TOPCon,420000
+SP04,10,TOPCon,510000

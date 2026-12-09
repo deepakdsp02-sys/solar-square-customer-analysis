@@ -1,0 +1,6 @@
+Customer_ID,Customer_Name,City,State,Phone,Ticket_ID,Issue,Priority,Status
+C101,Rahul Sharma,Bhopal,MP,9876543210,T101,Low generation,High,Open
+C102,Amit Verma,Indore,MP,9876543211,T102,Panel cleaning,Low,Closed
+C103,Priya Singh,Gwalior,MP,9876543212,T103,Inverter issue,High,Open
+C104,Neha Patel,Jaipur,Rajasthan,9876543213,T104,Installation query,Medium,Closed
+C105,Rohit Jain,Delhi,Delhi,9876543214,T105,Wiring problem,High,In Progress

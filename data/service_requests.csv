@@ -1,0 +1,6 @@
+Ticket_ID,Customer_ID,Issue,Priority,Status
+T101,C101,Low generation,High,Open
+T102,C102,Panel cleaning,Low,Closed
+T103,C103,Inverter issue,High,Open
+T104,C104,Installation query,Medium,Closed
+T105,C105,Wiring problem,High,In Progress
